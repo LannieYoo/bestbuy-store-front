@@ -10,7 +10,7 @@
     </button>
     <ul class="nav-links" :class="{ 'nav-links--open': isNavOpen }">
       <li><router-link to="/" @click="closeNav">Shop Electronics</router-link></li>
-      <li><router-link to="/cart" @click="closeNav">Cart ({{ cartItemCount }})</router-link></li>
+      <li><router-link to="/cart" @click="closeNav">My Cart ({{ cartItemCount }})</router-link></li>
     </ul>
   </nav>
 </template>
