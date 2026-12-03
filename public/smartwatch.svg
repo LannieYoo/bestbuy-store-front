@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Smartwatch">
+  <title>Smartwatch</title>
+  <rect width="400" height="400" fill="#eef2f6"/>
+  <rect x="165" y="40" width="70" height="320" rx="14" fill="#2f3b4c"/>
+  <rect x="125" y="130" width="150" height="140" rx="34" fill="#2f3b4c"/>
+  <rect x="139" y="144" width="122" height="112" rx="22" fill="#1f7ab8"/>
+  <line x1="200" y1="200" x2="200" y2="168" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <line x1="200" y1="200" x2="226" y2="212" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+</svg>

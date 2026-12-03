@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Keyboard">
+  <title>Keyboard</title>
+  <rect width="400" height="400" fill="#eef2f6"/>
+  <rect x="45" y="135" width="310" height="150" rx="14" fill="#2f3b4c"/>
+  <rect x="62" y="152" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="93" y="152" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="124" y="152" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="155" y="152" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="186" y="152" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="217" y="152" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="248" y="152" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="279" y="152" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="310" y="152" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="62" y="183" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="93" y="183" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="124" y="183" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="155" y="183" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="186" y="183" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="217" y="183" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="248" y="183" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="279" y="183" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="310" y="183" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="62" y="214" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="93" y="214" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="124" y="214" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="155" y="214" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="186" y="214" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="217" y="214" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="248" y="214" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="279" y="214" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="310" y="214" width="24" height="24" rx="4" fill="#1f7ab8"/>
+  <rect x="124" y="247" width="152" height="22" rx="5" fill="#1f7ab8"/>
+</svg>

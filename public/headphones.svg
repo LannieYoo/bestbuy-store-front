@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Headphones">
+  <title>Headphones</title>
+  <rect width="400" height="400" fill="#eef2f6"/>
+  <path d="M 110 235 A 90 95 0 0 1 290 235" fill="none" stroke="#2f3b4c" stroke-width="16" stroke-linecap="round"/>
+  <rect x="82" y="215" width="52" height="100" rx="20" fill="#1f7ab8"/>
+  <rect x="266" y="215" width="52" height="100" rx="20" fill="#1f7ab8"/>
+</svg>

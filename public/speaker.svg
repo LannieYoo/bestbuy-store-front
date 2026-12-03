@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Speaker">
+  <title>Speaker</title>
+  <rect width="400" height="400" fill="#eef2f6"/>
+  <rect x="125" y="70" width="150" height="260" rx="24" fill="#2f3b4c"/>
+  <circle cx="200" cy="135" r="26" fill="#1f7ab8"/>
+  <circle cx="200" cy="240" r="52" fill="#1f7ab8"/>
+  <circle cx="200" cy="240" r="20" fill="#2f3b4c"/>
+</svg>

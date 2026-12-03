@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Television">
+  <title>Television</title>
+  <rect width="400" height="400" fill="#eef2f6"/>
+  <rect x="40" y="90" width="320" height="190" rx="10" fill="#2f3b4c"/>
+  <rect x="52" y="102" width="296" height="166" rx="4" fill="#1f7ab8"/>
+  <line x1="130" y1="280" x2="110" y2="320" stroke="#2f3b4c" stroke-width="12" stroke-linecap="round"/>
+  <line x1="270" y1="280" x2="290" y2="320" stroke="#2f3b4c" stroke-width="12" stroke-linecap="round"/>
+</svg>

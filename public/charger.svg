@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Charger">
+  <title>Charger</title>
+  <rect width="400" height="400" fill="#eef2f6"/>
+  <rect x="160" y="70" width="16" height="60" rx="4" fill="#2f3b4c"/>
+  <rect x="224" y="70" width="16" height="60" rx="4" fill="#2f3b4c"/>
+  <rect x="120" y="120" width="160" height="180" rx="26" fill="#2f3b4c"/>
+  <polygon points="212,150 172,215 198,215 186,270 230,200 204,200" fill="#1f7ab8"/>
+  <rect x="180" y="312" width="40" height="14" rx="6" fill="#2f3b4c"/>
+</svg>
